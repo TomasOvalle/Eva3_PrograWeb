@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="stylesheet" href="/static/css/estilos.css">
+</head>
+<body>
+    <main>
+        <div class="container">
+            <form method="post" action="">
+                <h1>Formulario de notas</h1>
+                <div class="form-group">
+                    <label for="nota1">Nota 1:</label>
+                    <input type="number" name="nota1" id="nota1" min="10" max="70">
+                </div>
+                <div class="form-group">
+                    <label for="nota2">Nota 2:</label>
+                    <input type="number" name="nota2" id="nota2" min="10" max="70">
+                </div>
+                <div class="form-group">
+                    <label for="nota3">Nota 3:</label>
+                    <input type="number" name="nota3" id="nota3" min="10" max="70">
+                </div>
+                <div class="form-group">
+                    <label for="asistencia">Asistencia (%)</label>
+                    <input type="number" name="asistencia" id="asistencia" min="0" max="100">
+                </div>
+                <div>
+                    <input type="submit" value="Enviar">
+                </div>
+            </form>
+            <p>{{promedio}}</p>
+            <p>{{mensaje}}</p>
+        </div>
+    </main>
+</body>
+</html>
